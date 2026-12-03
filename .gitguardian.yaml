@@ -1,0 +1,7 @@
+version: 2
+secret:
+  # Cloudflare Web Analytics beacon token for dotdasher.com (src/app/layout.tsx).
+  # It is public by design: every page sends it to the browser.
+  ignored_matches:
+    - name: Cloudflare Web Analytics beacon token
+      match: 4f119bf585b14d1ebaa88775a2f55c90
