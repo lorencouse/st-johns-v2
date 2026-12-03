@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import Script from "next/script";
 import { Providers } from "@/components/providers";
 import "./globals.css";
 
@@ -15,6 +16,11 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
   preload: false,
 });
+
+// Cloudflare Web Analytics (cookieless page-view counts for dotdasher.com).
+// The token is public: it only tags beacons for this site. Production only, so
+// local dev and preview builds are not counted.
+const CF_ANALYTICS_TOKEN = "4f119bf585b14d1ebaa88775a2f55c90";
 
 export const metadata: Metadata = {
   title: "ContentFlow",
@@ -52,6 +58,13 @@ export default function RootLayout({
     >
       <body className="antialiased">
         <Providers>{children}</Providers>
+        {process.env.NODE_ENV === "production" && (
+          <Script
+            src="https://static.cloudflareinsights.com/beacon.min.js"
+            strategy="afterInteractive"
+            data-cf-beacon={JSON.stringify({ token: CF_ANALYTICS_TOKEN })}
+          />
+        )}
       </body>
     </html>
   );

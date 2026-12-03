@@ -6,7 +6,7 @@ export const metadata = {
 
 export default function PrivacyPage() {
   return (
-    <LegalPage title="Privacy policy" updated="March 9, 2026" updatedIso="2026-03-09">
+    <LegalPage title="Privacy policy" updated="December 2, 2026" updatedIso="2026-12-02">
       <LegalSection title="Overview">
         <p>
           ContentFlow (&quot;we&quot;, &quot;us&quot;, &quot;our&quot;) operates at dotdasher.com. This policy
@@ -35,6 +35,7 @@ export default function PrivacyPage() {
         <ul className="list-disc space-y-2 pl-5">
           <li><strong>Google OAuth &amp; YouTube Data API:</strong> For authentication and accessing your YouTube data. Google&apos;s privacy policy applies to data collected by Google. See <a href="https://policies.google.com/privacy" className={legalLink} target="_blank" rel="noopener noreferrer">Google&apos;s Privacy Policy</a>.</li>
           <li><strong>OpenAI:</strong> Video transcripts may be sent to OpenAI&apos;s API for cleanup and content generation. See <a href="https://openai.com/privacy" className={legalLink} target="_blank" rel="noopener noreferrer">OpenAI&apos;s Privacy Policy</a>.</li>
+          <li><strong>Cloudflare Web Analytics:</strong> To count page views and visits. It sets no cookies and does not track you across sites; it records the page, referrer, browser, and country of each visit. See <a href="https://www.cloudflare.com/privacypolicy/" className={legalLink} target="_blank" rel="noopener noreferrer">Cloudflare&apos;s Privacy Policy</a>.</li>
         </ul>
       </LegalSection>
 
