@@ -17,7 +17,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "ContentFlow",
+  title: "DotDasher",
   description: "Turn your video library into publishable content",
   icons: {
     icon: [

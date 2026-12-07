@@ -14,14 +14,14 @@ import { SiteHeader } from "@/components/site/site-header";
 
 const HEADLINE = "Sunday's sermon, Monday's blog post";
 const SUMMARY =
-  "ContentFlow turns your church's YouTube livestreams into edited, headed blog posts you can paste into Squarespace or any CMS.";
+  "DotDasher turns your church's YouTube livestreams into edited, headed blog posts you can paste into Squarespace or any CMS.";
 
 export const metadata: Metadata = {
-  title: `ContentFlow: ${HEADLINE}`,
+  title: `DotDasher: ${HEADLINE}`,
   description: SUMMARY,
   openGraph: {
     type: "website",
-    siteName: "ContentFlow",
+    siteName: "DotDasher",
     title: HEADLINE,
     description: SUMMARY,
   },
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
 
 const ACCESS_EMAIL =
   "mailto:support@dotdasher.com?subject=" +
-  encodeURIComponent("ContentFlow access for our church") +
+  encodeURIComponent("DotDasher access for our church") +
   "&body=" +
   encodeURIComponent("Church name:\nYouTube channel:\nWho will edit and approve posts:\n");
 
@@ -50,11 +50,11 @@ const passageSection = post.sections[post.passageSection];
 
 const questions: Question[] = [
   {
-    question: "What does ContentFlow read from my Google account?",
+    question: "What does DotDasher read from my Google account?",
     answer: (
       <p>
         Signing in shares your name, email address and profile picture. If you connect a YouTube
-        channel, ContentFlow also reads its videos, playlists and captions to make the drafts, and
+        channel, DotDasher also reads its videos, playlists and captions to make the drafts, and
         never changes anything on the channel. The{" "}
         <Link href="/privacy" className="underline underline-offset-4">
           privacy policy
@@ -100,7 +100,7 @@ const questions: Question[] = [
           privacy@dotdasher.com
         </a>{" "}
         and we remove your account, its YouTube data and every post. You can also take back
-        ContentFlow&apos;s access from your Google account&apos;s permissions page at any time.
+        DotDasher&apos;s access from your Google account&apos;s permissions page at any time.
       </p>
     ),
   },

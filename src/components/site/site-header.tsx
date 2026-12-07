@@ -13,7 +13,7 @@ export function SiteHeader({ children }: { children?: React.ReactNode }) {
     <header className="bg-black text-white dark:bg-zinc-900">
       <nav className="mx-auto flex w-full max-w-7xl items-center justify-between gap-2 px-4 py-2 sm:px-8" aria-label="Main">
         <Link href="/" className={`${navLink} -ml-2 text-lg font-semibold`}>
-          ContentFlow
+          DotDasher
         </Link>
         <div className="flex items-center gap-1 text-base">
           <Link href="/privacy" className={`${navLink} text-zinc-300 hover:text-white`}>

@@ -1,7 +1,7 @@
 import { LegalPage, LegalSection, legalLink } from "@/components/site/legal-page";
 
 export const metadata = {
-  title: "Terms of service - ContentFlow",
+  title: "Terms of service - DotDasher",
 };
 
 export default function TermsPage() {
@@ -9,14 +9,14 @@ export default function TermsPage() {
     <LegalPage title="Terms of service" updated="March 9, 2026" updatedIso="2026-03-09">
       <LegalSection title="1. Acceptance of terms">
         <p>
-          By accessing or using ContentFlow at dotdasher.com (&quot;the Service&quot;), you agree to be bound
+          By accessing or using DotDasher at dotdasher.com (&quot;the Service&quot;), you agree to be bound
           by these Terms of Service. If you do not agree, do not use the Service.
         </p>
       </LegalSection>
 
       <LegalSection title="2. Description of service">
         <p>
-          ContentFlow is a web application that helps you convert YouTube video content into
+          DotDasher is a web application that helps you convert YouTube video content into
           blog-ready articles. The Service imports video metadata and captions from your YouTube
           channel, generates content drafts using AI, and provides editing and export tools.
         </p>
@@ -28,7 +28,7 @@ export default function TermsPage() {
 
       <LegalSection title="4. Your content">
         <p>You retain ownership of all content you create using the Service, including edited drafts and exports. You grant us a limited license to store and process your content solely to provide the Service to you.</p>
-        <p>You are responsible for ensuring you have the right to use and repurpose the video content you import. ContentFlow does not claim ownership over your YouTube videos or the content derived from them.</p>
+        <p>You are responsible for ensuring you have the right to use and repurpose the video content you import. DotDasher does not claim ownership over your YouTube videos or the content derived from them.</p>
       </LegalSection>
 
       <LegalSection title="5. YouTube data">

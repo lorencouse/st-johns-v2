@@ -1,6 +1,6 @@
 {
-  "name": "ContentFlow",
-  "short_name": "ContentFlow",
+  "name": "DotDasher",
+  "short_name": "DotDasher",
   "description": "Turn your video library into publishable content",
   "start_url": "/",
   "display": "standalone",

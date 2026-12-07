@@ -20,7 +20,7 @@ export function SiteFooter() {
             Contact
           </a>
         </div>
-        <p className="text-zinc-600 tabular-nums dark:text-zinc-400">&copy; {new Date().getFullYear()} ContentFlow</p>
+        <p className="text-zinc-600 tabular-nums dark:text-zinc-400">&copy; {new Date().getFullYear()} DotDasher</p>
       </div>
     </footer>
   );
