@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import { Providers } from "@/components/providers";
 import { SITE_URL } from "@/lib/site";
 import "./globals.css";
 
@@ -52,9 +51,9 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable}`}
       suppressHydrationWarning
     >
-      <body className="antialiased">
-        <Providers>{children}</Providers>
-      </body>
+      {/* The session provider lives in the signed-in layouts (/app and /w/), so
+          the public pages ship without its client JavaScript. */}
+      <body className="antialiased">{children}</body>
     </html>
   );
 }
