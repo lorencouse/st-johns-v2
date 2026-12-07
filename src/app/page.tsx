@@ -11,6 +11,7 @@ import { MomentLink } from "@/components/landing/moment-link";
 import { literata } from "@/components/site/literata";
 import { SiteFooter } from "@/components/site/site-footer";
 import { SiteHeader } from "@/components/site/site-header";
+import { SITE_URL } from "@/lib/site";
 
 const HEADLINE = "Sunday's sermon, Monday's blog post";
 const SUMMARY =
@@ -19,6 +20,7 @@ const SUMMARY =
 export const metadata: Metadata = {
   title: `DotDasher: ${HEADLINE}`,
   description: SUMMARY,
+  alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     siteName: "DotDasher",
@@ -30,6 +32,34 @@ export const metadata: Metadata = {
     title: HEADLINE,
     description: SUMMARY,
   },
+};
+
+// Organization + SoftwareApplication JSON-LD, so search engines and AI
+// assistants can tell who makes the product and what it is. sameAs stays out
+// until the brand has public profiles to point at.
+const STRUCTURED_DATA = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": `${SITE_URL}/#organization`,
+      name: "DotDasher",
+      url: `${SITE_URL}/`,
+      logo: `${SITE_URL}/icons/favicon.svg`,
+      email: "support@dotdasher.com",
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": `${SITE_URL}/#software`,
+      name: "DotDasher",
+      url: `${SITE_URL}/`,
+      applicationCategory: "BusinessApplication",
+      operatingSystem: "Web",
+      description:
+        "Turns a church's YouTube livestreams into edited, headed blog posts you can paste into Squarespace or any CMS.",
+      publisher: { "@id": `${SITE_URL}/#organization` },
+    },
+  ],
 };
 
 const ACCESS_EMAIL =
@@ -109,6 +139,11 @@ const questions: Question[] = [
 export default function LandingPage() {
   return (
     <div className={`${literata.className} flex min-h-svh flex-col bg-white text-zinc-950 dark:bg-zinc-950 dark:text-zinc-50`}>
+      <script
+        type="application/ld+json"
+        // JSON.stringify output with "<" escaped cannot close the script tag.
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(STRUCTURED_DATA).replace(/</g, "\\u003c") }}
+      />
       {/* The one dark band: the service as recorded and the post it becomes. */}
       <SiteHeader>
         <div className={`${FRAME} ${GRID} pt-10 pb-12 sm:pt-20 lg:pt-16 lg:pb-20`}>

@@ -4,3 +4,5 @@ Disallow: /app
 Disallow: /w/
 Disallow: /api/
 Disallow: /invite/
+
+Sitemap: https://dotdasher.com/sitemap.xml
