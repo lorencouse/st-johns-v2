@@ -29,7 +29,7 @@ export default async function SignInPage({
         <div className="w-full max-w-sm space-y-8 text-center">
           <div>
             <h1 className="text-3xl font-bold tracking-tight">
-              Sign in to ContentFlow
+              Sign in to DotDasher
             </h1>
             <p className="mt-3 text-base text-zinc-600 dark:text-zinc-400">
               Sign in with Google to get started. You can connect your

@@ -1,7 +1,7 @@
 import { LegalPage, LegalSection, legalLink } from "@/components/site/legal-page";
 
 export const metadata = {
-  title: "Privacy policy - ContentFlow",
+  title: "Privacy policy - DotDasher",
 };
 
 export default function PrivacyPage() {
@@ -9,7 +9,7 @@ export default function PrivacyPage() {
     <LegalPage title="Privacy policy" updated="March 9, 2026" updatedIso="2026-03-09">
       <LegalSection title="Overview">
         <p>
-          ContentFlow (&quot;we&quot;, &quot;us&quot;, &quot;our&quot;) operates at dotdasher.com. This policy
+          DotDasher (&quot;we&quot;, &quot;us&quot;, &quot;our&quot;) operates at dotdasher.com. This policy
           explains how we collect, use, and protect your information when you use our service.
         </p>
       </LegalSection>
@@ -17,7 +17,7 @@ export default function PrivacyPage() {
       <LegalSection title="Information we collect">
         <p><strong>Account information:</strong> When you sign in with Google, we receive your name, email address, and profile picture from your Google account.</p>
         <p><strong>YouTube data:</strong> With your permission, we access your YouTube channel information, playlists, video metadata, and captions using the YouTube Data API. This data is used solely to generate content drafts within the app. We access this data in read-only mode and never modify your YouTube account.</p>
-        <p><strong>Content you create:</strong> Drafts, edits, and exports you create within ContentFlow are stored in our database and associated with your workspace.</p>
+        <p><strong>Content you create:</strong> Drafts, edits, and exports you create within DotDasher are stored in our database and associated with your workspace.</p>
       </LegalSection>
 
       <LegalSection title="How we use your information">
@@ -40,7 +40,7 @@ export default function PrivacyPage() {
 
       <LegalSection title="Google API Services User Data Policy">
         <p>
-          ContentFlow&apos;s use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" className={legalLink} target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>, including the Limited Use requirements.
+          DotDasher&apos;s use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" className={legalLink} target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>, including the Limited Use requirements.
         </p>
       </LegalSection>
 
@@ -54,7 +54,7 @@ export default function PrivacyPage() {
 
       <LegalSection title="Revoking access">
         <p>
-          You can revoke ContentFlow&apos;s access to your Google account at any time through your <a href="https://myaccount.google.com/permissions" className={legalLink} target="_blank" rel="noopener noreferrer">Google Account permissions</a> page.
+          You can revoke DotDasher&apos;s access to your Google account at any time through your <a href="https://myaccount.google.com/permissions" className={legalLink} target="_blank" rel="noopener noreferrer">Google Account permissions</a> page.
         </p>
       </LegalSection>
 
