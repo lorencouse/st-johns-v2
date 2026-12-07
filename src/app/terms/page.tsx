@@ -1,7 +1,11 @@
+import type { Metadata } from "next";
 import { LegalPage, LegalSection, legalLink } from "@/components/site/legal-page";
 
-export const metadata = {
+export const metadata: Metadata = {
   title: "Terms of service - DotDasher",
+  description:
+    "The terms for using DotDasher at dotdasher.com: accounts, your content and YouTube data, AI-generated drafts and acceptable use.",
+  alternates: { canonical: "/terms" },
 };
 
 export default function TermsPage() {

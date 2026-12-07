@@ -1,9 +1,15 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { signIn } from "@/server/auth";
 import { sanitizeLocalRedirectPath } from "@/lib/security";
 import { literata } from "@/components/site/literata";
 import { SiteFooter } from "@/components/site/site-footer";
 import { SiteHeader } from "@/components/site/site-header";
+
+export const metadata: Metadata = {
+  title: "Sign in - DotDasher",
+  robots: { index: false },
+};
 
 export default async function SignInPage({
   searchParams,

@@ -1,7 +1,11 @@
+import type { Metadata } from "next";
 import { LegalPage, LegalSection, legalLink } from "@/components/site/legal-page";
 
-export const metadata = {
+export const metadata: Metadata = {
   title: "Privacy policy - DotDasher",
+  description:
+    "What DotDasher collects when you sign in with Google and connect YouTube, how it is used and stored, and how to delete it.",
+  alternates: { canonical: "/privacy" },
 };
 
 export default function PrivacyPage() {
