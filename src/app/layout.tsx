@@ -18,6 +18,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  // Resolves relative metadata URLs (og:url, og:image) to absolute ones; crawlers
+  // and link previews ignore relative URLs.
   metadataBase: new URL(SITE_URL),
   title: "DotDasher",
   description: "Turn your video library into publishable content",
