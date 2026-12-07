@@ -28,28 +28,33 @@ export function QuestionIndex({ heading, questions }: { heading: string; questio
             const isOpen = open === i;
             return (
               <li key={q.question}>
-                <button
-                  type="button"
-                  aria-expanded={isOpen}
-                  aria-controls={`${id}-answer-${i}`}
-                  onClick={() => setOpen(isOpen && !isWide() ? null : i)}
-                  onMouseEnter={() => isWide() && setOpen(i)}
-                  className={`group flex min-h-11 w-full items-start gap-3 py-2 text-left text-lg whitespace-normal transition-colors duration-150 ${
-                    isOpen ? "text-zinc-950 dark:text-zinc-50" : "text-zinc-600 hover:text-zinc-950 dark:text-zinc-400 dark:hover:text-zinc-50"
-                  }`}
-                >
-                  <span
-                    aria-hidden
-                    className={`mt-2.5 h-2 w-2 shrink-0 rounded-full transition-colors duration-150 ${
-                      isOpen ? "bg-zinc-950 dark:bg-zinc-50" : "bg-zinc-400 dark:bg-zinc-600"
+                {/* The question is a real heading, so it outlines the page; the
+                    button inside it opens the answer. Plain wrapping keeps the
+                    list looking as it did before the headings. */}
+                <h3 className="text-wrap">
+                  <button
+                    type="button"
+                    aria-expanded={isOpen}
+                    aria-controls={`${id}-answer-${i}`}
+                    onClick={() => setOpen(isOpen && !isWide() ? null : i)}
+                    onMouseEnter={() => isWide() && setOpen(i)}
+                    className={`group flex min-h-11 w-full items-start gap-3 py-2 text-left text-lg whitespace-normal transition-colors duration-150 ${
+                      isOpen ? "text-zinc-950 dark:text-zinc-50" : "text-zinc-600 hover:text-zinc-950 dark:text-zinc-400 dark:hover:text-zinc-50"
                     }`}
-                  />
-                  <span className="min-w-0">{q.question}</span>
-                </button>
+                  >
+                    <span
+                      aria-hidden
+                      className={`mt-2.5 h-2 w-2 shrink-0 rounded-full transition-colors duration-150 ${
+                        isOpen ? "bg-zinc-950 dark:bg-zinc-50" : "bg-zinc-400 dark:bg-zinc-600"
+                      }`}
+                    />
+                    <span className="min-w-0">{q.question}</span>
+                  </button>
+                </h3>
                 <div
                   id={`${id}-answer-${i}`}
                   hidden={!isOpen}
-                  className="pb-4 pl-5 text-lg leading-relaxed lg:hidden"
+                  className="space-y-4 pb-4 pl-5 text-lg leading-relaxed lg:hidden"
                 >
                   {q.answer}
                 </div>
@@ -59,8 +64,19 @@ export function QuestionIndex({ heading, questions }: { heading: string; questio
         </ul>
       </div>
       <div className="hidden lg:col-span-4 lg:col-start-7 lg:block">
-        <div aria-live="polite" className="sticky top-28 pt-16 text-2xl leading-snug">
-          {questions[shown].answer}
+        {/* Every answer sits in the same cell, the hidden ones invisible, so the
+            pane is as tall as the longest answer and the page below does not
+            jump as the pointer moves down the list. */}
+        <div aria-live="polite" className="sticky top-28 grid pt-16 text-2xl leading-snug">
+          {questions.map((q, i) => (
+            <div
+              key={q.question}
+              aria-hidden={i !== shown}
+              className={`col-start-1 row-start-1 space-y-4 ${i === shown ? "" : "invisible"}`}
+            >
+              {q.answer}
+            </div>
+          ))}
         </div>
       </div>
     </div>
