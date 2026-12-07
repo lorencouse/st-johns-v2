@@ -23,12 +23,13 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
+    url: "/",
     siteName: "DotDasher",
     title: HEADLINE,
     description: SUMMARY,
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: HEADLINE,
     description: SUMMARY,
   },
