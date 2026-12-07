@@ -81,6 +81,30 @@ const passageSection = post.sections[post.passageSection];
 
 const questions: Question[] = [
   {
+    question: "How does it work?",
+    answer: (
+      <>
+        <p>
+          DotDasher turns a church&apos;s YouTube livestreams into blog posts. Connect your
+          channel and each service appears in your library. DotDasher takes the video&apos;s
+          captions, or transcribes the audio with speech recognition when there are none.
+        </p>
+        <p>
+          AI then edits the transcript lightly: it drops filler words, fixes punctuation, splits
+          it into paragraphs and adds headings, each linked to its moment in the livestream. Add
+          the service bulletin or sermon notes and names, Bible verses and hymn titles come out
+          spelled right, while the preacher&apos;s words stay as spoken.
+        </p>
+        <p>
+          Editors shape the draft and a reviewer approves it. One button then copies the post
+          into a Squarespace Text block, or you can export HTML or Markdown for WordPress, Ghost
+          or any other site. Every post opens with a note that the transcript is not word for
+          word.
+        </p>
+      </>
+    ),
+  },
+  {
     question: "What does DotDasher read from my Google account?",
     answer: (
       <p>
