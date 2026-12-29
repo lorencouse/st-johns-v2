@@ -72,6 +72,10 @@ back on, so:
 - Labels and buttons are in sentence case; no em-dashes in UI copy.
 - Use the existing Tailwind spacing, radius and color scales; no one-off magic values.
 
+## Public pages
+
+St John's excerpt only, with a link to the church's page. No social profiles, no credit link (2026-12-25). Use the Impeccable skill for any screen.
+
 ## Package Manager
 
 Use `bun`, not npm or pnpm.
